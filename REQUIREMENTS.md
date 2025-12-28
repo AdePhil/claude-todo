@@ -84,3 +84,5 @@ Vibe Board is a minimalist project management tool designed for developers who w
 - Staggered entrance animations
 - Drag overlay with rotation effect
 - Focus rings for keyboard navigation
+- Task cards have persistent color-coded accent lines (full height)
+- Minimal header with logo and tagline only

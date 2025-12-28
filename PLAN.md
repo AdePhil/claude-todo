@@ -1,5 +1,9 @@
 # Vibe Board - Implementation Plan
 
+## Repository
+- **GitHub**: https://github.com/ahmedadebisi/claude-todo
+- **Branch**: main
+
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
