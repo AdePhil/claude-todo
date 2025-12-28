@@ -69,6 +69,11 @@ Vibe Board is a minimalist project management tool designed for developers who w
 - **Text Muted**: #666666, #A3A3A3
 - **Borders**: #2A2A2A
 
+### Column Status Colors
+- **Todo**: #818CF8 (indigo)
+- **In Progress**: #FBBF24 (amber)
+- **Complete**: #34D399 (emerald)
+
 ### Typography
 - Display: Syne (or system-ui fallback)
 - Body: Syne

@@ -14,9 +14,9 @@ interface KanbanColumnProps {
 }
 
 const columnAccents: Record<ColumnId, { color: string; bg: string }> = {
-  'todo': { color: '#2DD4BF', bg: 'rgba(45, 212, 191, 0.08)' },
-  'in-progress': { color: '#14B8A6', bg: 'rgba(20, 184, 166, 0.08)' },
-  'complete': { color: '#A3A3A3', bg: 'rgba(163, 163, 163, 0.08)' },
+  'todo': { color: '#818CF8', bg: 'rgba(129, 140, 248, 0.08)' },
+  'in-progress': { color: '#FBBF24', bg: 'rgba(251, 191, 36, 0.08)' },
+  'complete': { color: '#34D399', bg: 'rgba(52, 211, 153, 0.08)' },
 }
 
 export function KanbanColumn({ id, title, tasks, onDeleteTask, index }: KanbanColumnProps) {
