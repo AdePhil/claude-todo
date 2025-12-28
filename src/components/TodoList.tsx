@@ -33,7 +33,7 @@ export function TodoList({ tasks, onMoveToInProgress }: TodoListProps) {
         </div>
         <div
           className="flex items-center justify-center w-8 h-8 rounded-lg text-sm font-bold"
-          style={{ backgroundColor: 'rgba(255, 107, 74, 0.1)', color: '#FF6B4A' }}
+          style={{ backgroundColor: 'rgba(45, 212, 191, 0.1)', color: '#2DD4BF' }}
         >
           {todoTasks.length}
         </div>

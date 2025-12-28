@@ -17,7 +17,7 @@ export function NotesArea({ notes, onNotesChange }: NotesAreaProps) {
       className="flex flex-col h-full rounded-2xl p-5 transition-all duration-300"
       style={{
         backgroundColor: '#161616',
-        border: `1px solid ${isFocused ? 'rgba(255, 107, 74, 0.3)' : '#2A2A2A'}`,
+        border: `1px solid ${isFocused ? 'rgba(45, 212, 191, 0.3)' : '#2A2A2A'}`,
       }}
     >
       {/* Header */}
@@ -38,7 +38,7 @@ export function NotesArea({ notes, onNotesChange }: NotesAreaProps) {
         </div>
         {isFocused && (
           <div className="flex items-center gap-1.5">
-            <div className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#FF6B4A' }} />
+            <div className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#2DD4BF' }} />
             <span className="text-[10px] uppercase tracking-wider" style={{ color: '#666666' }}>
               editing
             </span>
@@ -82,7 +82,7 @@ export function NotesArea({ notes, onNotesChange }: NotesAreaProps) {
             onClick={() => onNotesChange('')}
             className="text-[10px] uppercase tracking-widest transition-colors"
             style={{ fontFamily: "'Syne', sans-serif", color: '#666666' }}
-            onMouseEnter={(e) => { e.currentTarget.style.color = '#FF6B4A' }}
+            onMouseEnter={(e) => { e.currentTarget.style.color = '#2DD4BF' }}
             onMouseLeave={(e) => { e.currentTarget.style.color = '#666666' }}
           >
             Clear

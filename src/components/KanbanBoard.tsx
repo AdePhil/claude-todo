@@ -150,14 +150,14 @@ export function KanbanBoard({ tasks, onTasksChange }: KanbanBoardProps) {
             {isFocused && (
               <div
                 className="absolute bottom-0 left-4 right-4 h-[1px]"
-                style={{ background: 'linear-gradient(to right, #FF6B4A, transparent)' }}
+                style={{ background: 'linear-gradient(to right, #2DD4BF, transparent)' }}
               />
             )}
           </div>
           <button
             type="submit"
             className="group relative px-6 py-3 rounded-lg text-sm font-semibold transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
-            style={{ backgroundColor: '#FF6B4A', color: '#0D0D0D' }}
+            style={{ backgroundColor: '#2DD4BF', color: '#0D0D0D' }}
           >
             <span className="relative z-10">Add Task</span>
           </button>
@@ -191,8 +191,8 @@ export function KanbanBoard({ tasks, onTasksChange }: KanbanBoardProps) {
               className="rounded-xl p-4 shadow-2xl rotate-2"
               style={{
                 backgroundColor: '#1C1C1C',
-                border: '1px solid #FF6B4A',
-                boxShadow: '0 25px 50px -12px rgba(255, 107, 74, 0.2)',
+                border: '1px solid #2DD4BF',
+                boxShadow: '0 25px 50px -12px rgba(45, 212, 191, 0.2)',
               }}
             >
               <p className="text-sm" style={{ fontFamily: "'Syne', sans-serif", color: '#FAFAFA' }}>

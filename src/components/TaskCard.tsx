@@ -65,8 +65,8 @@ export function TaskCard({ task, onDelete, columnAccent, index }: TaskCardProps)
           className="opacity-0 group-hover:opacity-100 flex items-center justify-center w-6 h-6 rounded-lg transition-all duration-200"
           style={{ color: '#666666' }}
           onMouseEnter={(e) => {
-            e.currentTarget.style.color = '#FF6B4A'
-            e.currentTarget.style.backgroundColor = 'rgba(255, 107, 74, 0.1)'
+            e.currentTarget.style.color = '#2DD4BF'
+            e.currentTarget.style.backgroundColor = 'rgba(45, 212, 191, 0.1)'
           }}
           onMouseLeave={(e) => {
             e.currentTarget.style.color = '#666666'

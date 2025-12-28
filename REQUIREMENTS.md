@@ -63,8 +63,8 @@ Vibe Board is a minimalist project management tool designed for developers who w
 ### Theme: Neo-Brutalist Editorial
 - **Background**: #0D0D0D (deep black)
 - **Surface/Cards**: #161616, #1C1C1C
-- **Primary Accent**: #FF6B4A (warm coral)
-- **Secondary Accent**: #CAFF4A (electric lime)
+- **Primary Accent**: #2DD4BF (turquoise)
+- **Secondary Accent**: #14B8A6 (teal)
 - **Text Primary**: #FAFAFA
 - **Text Muted**: #666666, #A3A3A3
 - **Borders**: #2A2A2A

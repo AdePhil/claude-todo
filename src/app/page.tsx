@@ -40,8 +40,8 @@ export default function Home() {
     <div className="h-screen flex flex-col overflow-hidden" style={{ backgroundColor: '#0D0D0D', color: '#FAFAFA' }}>
       {/* Ambient Gradient Background */}
       <div className="fixed inset-0 pointer-events-none">
-        <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#FF6B4A] opacity-[0.03] blur-[120px] rounded-full" />
-        <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-[#CAFF4A] opacity-[0.02] blur-[100px] rounded-full" />
+        <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#2DD4BF] opacity-[0.03] blur-[120px] rounded-full" />
+        <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-[#14B8A6] opacity-[0.02] blur-[100px] rounded-full" />
       </div>
 
       {/* Header */}
@@ -49,7 +49,7 @@ export default function Home() {
         <div className="flex items-center justify-between">
           <div className="flex items-baseline gap-4">
             <h1 className="text-2xl font-bold tracking-tight" style={{ fontFamily: "'Syne', sans-serif", color: '#FAFAFA' }}>
-              vibe<span style={{ color: '#FF6B4A' }}>.</span>board
+              vibe<span style={{ color: '#2DD4BF' }}>.</span>board
             </h1>
             <span className="text-xs font-medium tracking-widest uppercase" style={{ color: '#666666' }}>
               Flow State
@@ -77,7 +77,7 @@ export default function Home() {
       </main>
 
       {/* Footer Accent Line */}
-      <div className="h-[2px] bg-gradient-to-r from-transparent via-[#FF6B4A] to-transparent opacity-30" />
+      <div className="h-[2px] bg-gradient-to-r from-transparent via-[#2DD4BF] to-transparent opacity-30" />
     </div>
   )
 }
