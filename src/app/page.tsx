@@ -57,11 +57,6 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-3">
             <div className="h-2 w-2 rounded-full animate-pulse" style={{ backgroundColor: '#CAFF4A' }} />
-            {isLoaded && (
-              <span className="text-xs" style={{ fontFamily: "'Instrument Serif', serif", fontStyle: 'italic', color: '#666666' }}>
-                {new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' })}
-              </span>
-            )}
           </div>
         </div>
       </header>
