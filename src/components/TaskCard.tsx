@@ -36,7 +36,7 @@ export function TaskCard({ task, onDelete, columnAccent, index }: TaskCardProps)
         opacity: isDragging ? 0.5 : 1,
       }}
       className={`group relative rounded-xl p-4 cursor-grab active:cursor-grabbing transition-all duration-200 animate-scale-in ${
-        isDragging ? 'scale-105 shadow-2xl z-50' : 'hover:translate-y-[-2px]'
+        isDragging ? 'scale-105 shadow-2xl z-50' : ''
       }`}
       {...attributes}
       {...listeners}
