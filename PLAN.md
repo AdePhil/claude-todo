@@ -1,7 +1,7 @@
 # Vibe Board - Implementation Plan
 
 ## Repository
-- **GitHub**: https://github.com/ahmedadebisi/claude-todo
+- **GitHub**: https://github.com/AdePhil/claude-todo
 - **Branch**: main
 
 ## Tech Stack
