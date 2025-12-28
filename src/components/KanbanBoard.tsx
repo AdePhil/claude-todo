@@ -25,6 +25,7 @@ interface KanbanBoardProps {
 export function KanbanBoard({ tasks, onTasksChange }: KanbanBoardProps) {
   const [activeTask, setActiveTask] = useState<Task | null>(null)
   const [newTaskTitle, setNewTaskTitle] = useState('')
+  const [isFocused, setIsFocused] = useState(false)
 
   const sensors = useSensors(
     useSensor(PointerSensor, {
@@ -129,24 +130,41 @@ export function KanbanBoard({ tasks, onTasksChange }: KanbanBoardProps) {
 
   return (
     <div className="flex flex-col h-full">
-      <form onSubmit={handleAddTask} className="mb-4">
-        <div className="flex gap-2">
-          <input
-            type="text"
-            value={newTaskTitle}
-            onChange={(e) => setNewTaskTitle(e.target.value)}
-            placeholder="Add a new task..."
-            className="flex-1 bg-zinc-800 border border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-600"
-          />
+      {/* Add Task Form */}
+      <form onSubmit={handleAddTask} className="mb-6">
+        <div
+          className="relative flex gap-3 p-1 rounded-xl transition-all duration-300"
+          style={{ backgroundColor: isFocused ? '#1C1C1C' : '#161616' }}
+        >
+          <div className="flex-1 relative">
+            <input
+              type="text"
+              value={newTaskTitle}
+              onChange={(e) => setNewTaskTitle(e.target.value)}
+              onFocus={() => setIsFocused(true)}
+              onBlur={() => setIsFocused(false)}
+              placeholder="What needs to be done?"
+              className="w-full bg-transparent px-4 py-3 text-sm focus:outline-none"
+              style={{ fontFamily: "'Syne', sans-serif", color: '#FAFAFA' }}
+            />
+            {isFocused && (
+              <div
+                className="absolute bottom-0 left-4 right-4 h-[1px]"
+                style={{ background: 'linear-gradient(to right, #FF6B4A, transparent)' }}
+              />
+            )}
+          </div>
           <button
             type="submit"
-            className="bg-zinc-700 hover:bg-zinc-600 text-zinc-100 px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+            className="group relative px-6 py-3 rounded-lg text-sm font-semibold transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
+            style={{ backgroundColor: '#FF6B4A', color: '#0D0D0D' }}
           >
-            Add
+            <span className="relative z-10">Add Task</span>
           </button>
         </div>
       </form>
 
+      {/* Kanban Columns */}
       <DndContext
         sensors={sensors}
         collisionDetection={closestCorners}
@@ -154,22 +172,32 @@ export function KanbanBoard({ tasks, onTasksChange }: KanbanBoardProps) {
         onDragOver={handleDragOver}
         onDragEnd={handleDragEnd}
       >
-        <div className="flex gap-4 flex-1 min-h-0">
-          {COLUMNS.map((column) => (
+        <div className="flex gap-5 flex-1 min-h-0">
+          {COLUMNS.map((column, index) => (
             <KanbanColumn
               key={column.id}
               id={column.id}
               title={column.title}
               tasks={getTasksByColumn(column.id)}
               onDeleteTask={handleDeleteTask}
+              index={index}
             />
           ))}
         </div>
 
         <DragOverlay>
           {activeTask ? (
-            <div className="bg-zinc-800 border border-zinc-600 rounded-lg p-3 shadow-xl">
-              <p className="text-sm text-zinc-100">{activeTask.title}</p>
+            <div
+              className="rounded-xl p-4 shadow-2xl rotate-2"
+              style={{
+                backgroundColor: '#1C1C1C',
+                border: '1px solid #FF6B4A',
+                boxShadow: '0 25px 50px -12px rgba(255, 107, 74, 0.2)',
+              }}
+            >
+              <p className="text-sm" style={{ fontFamily: "'Syne', sans-serif", color: '#FAFAFA' }}>
+                {activeTask.title}
+              </p>
             </div>
           ) : null}
         </DragOverlay>
