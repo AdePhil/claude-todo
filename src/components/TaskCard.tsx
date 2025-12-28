@@ -43,7 +43,7 @@ export function TaskCard({ task, onDelete, columnAccent, index }: TaskCardProps)
     >
       {/* Accent Line */}
       <div
-        className="absolute left-0 top-3 bottom-3 w-[3px] rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+        className="absolute left-0 top-0 bottom-0 w-[3px] rounded-l-xl"
         style={{ backgroundColor: columnAccent }}
       />
 
