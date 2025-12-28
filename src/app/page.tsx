@@ -55,9 +55,6 @@ export default function Home() {
               Flow State
             </span>
           </div>
-          <div className="flex items-center gap-3">
-            <div className="h-2 w-2 rounded-full animate-pulse" style={{ backgroundColor: '#CAFF4A' }} />
-          </div>
         </div>
       </header>
 
